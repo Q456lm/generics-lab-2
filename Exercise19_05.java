@@ -23,8 +23,14 @@ public class Exercise19_05 {
      */
     public static <E extends Comparable<E>> E max(E[] list) {
         // TODO: Implement this method
-        System.out.println("TODO: max() not implemented yet");
-        return null;
+        E max = list[0];
+        for (E item:list){
+            if (item.compareTo(max) > 0){
+                max = item;
+            }
+        }
+
+        return max;
     }
 
     public static void main(String[] args) {
